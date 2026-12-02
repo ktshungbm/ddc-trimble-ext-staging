@@ -1,0 +1,10 @@
+{
+  "icon": "https://ktshungbm.github.io/ddc-trimble-ext-staging/suite-v01/brand/LOGO_DAIDUNG_ORIGINAL.png",
+  "enabled": true,
+  "title": "DDC SUITE [STAGING-SUITE01]",
+  "description": "DDC 3D Extension: ① IFC revision compare (SHOP IFC CONTROL) · ② fabrication grouping, MTO & packing list.",
+  "url": "https://ktshungbm.github.io/ddc-trimble-ext-staging/suite-v01/suite.html",
+  "extensionType": [
+    "3dviewer"
+  ]
+}
