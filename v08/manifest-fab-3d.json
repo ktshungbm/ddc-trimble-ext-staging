@@ -1,0 +1,10 @@
+{
+  "icon": "https://ktshungbm.github.io/ddc-trimble-ext-staging/v08/brand/LOGO_DAIDUNG_ORIGINAL.png",
+  "enabled": true,
+  "title": "DDC FABRICATION CLASSIFIER [STAGING-V08]",
+  "description": "DDC 3D Extension: group real IFC assemblies/parts for fabrication, IFC weight & bounding box, snapshots.",
+  "url": "https://ktshungbm.github.io/ddc-trimble-ext-staging/v08/fab.html",
+  "extensionType": [
+    "3dviewer"
+  ]
+}
